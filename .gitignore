@@ -1,0 +1,13 @@
+bin/
+dist/
+
+.idea/
+.vscode/
+
+go/pkg/mod/
+
+*.exe
+*.log
+
+.env
+config/local.yaml
